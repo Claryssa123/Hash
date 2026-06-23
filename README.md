@@ -1,0 +1,2 @@
+# Hash
+Algoritimo Hash
